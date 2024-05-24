@@ -7,7 +7,7 @@ Tài liệu rõ ràng: CodeIgniter có tài liệu rất chi tiết và dễ hi�
 Bảo mật: CodeIgniter có nhiều tính năng bảo mật tích hợp, như bảo vệ CSRF và XSS.
 Kiến trúc MVC: CodeIgniter sử dụng mô hình MVC (Model-View-Controller), giúp tổ chức code một cách rõ ràng và dễ bảo dưỡng.
 Tính linh hoạt: CodeIgniter không ép buộc bạn tuân theo quy tắc cố định như các framework khác. Bạn có thể tự do phát triển theo cách của mình.
-## install
+## Setup
 Đầu tiên, tải xuống phiên bản mới nhất của CodeIgniter từ trang web chính thức: https://codeigniter.com/download
 Giải nén tệp tải về. Bạn sẽ thấy một thư mục có tên `CodeIgniter`.
 Đổi tên và mở thư mục trong vsCode
@@ -25,3 +25,4 @@ link wiki: https://github.com/duongducbinh/KTGKBai2/wiki/FrameWork-Codeigniter
 
 ***
 # 3.Screenshot màn hình chạy project
+
